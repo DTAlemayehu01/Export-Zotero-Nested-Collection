@@ -1,0 +1,17 @@
+#+title: Zotero Nested Backup Script
+
+A simple python script to create a nested backup of attachments and references from Zotero in Biblatex.
+
+The script relies only on built-in python3 dependencies.
+
+* Execution Steps
+You'll need to open your Zotero client and ensure your localhost API in your Zotero client
+
+[[./instruction_screenshot.png]]
+
+Then in the directory you want your directory to be saved to:
+#+begin_src sh
+./export-zotero-tree.py
+#+end_src
+
+Which will save all references and attachments into =$PWD/Zotero/*=
